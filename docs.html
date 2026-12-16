@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Documentation & Features — Andromeda Writer</title>
   <meta name="description" content="Complete documentation, user guide, keyboard shortcuts, and feature showcase for Andromeda LaTeX Writer.">
+    <link rel="canonical" href="https://andromedawriter.com/docs.html">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/docs.css">
   <link rel="icon" type="image/png" href="assets/images/logo.png">
@@ -18,7 +19,7 @@
   <!-- Header & Navigation -->
   <header class="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="brand-logo" id="brand-logo-link">
+      <a href="/" class="brand-logo" id="brand-logo-link">
         <img src="assets/images/logo.png" alt="Andromeda Logo">
         <span>Andromeda</span>
         <span class="brand-badge">Docs</span>
@@ -26,7 +27,7 @@
 
       <nav>
         <ul class="nav-links">
-          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="/" class="nav-link">Home</a></li>
           <li><a href="https://plans.andromedawriter.com" class="nav-link">Plans</a></li>
           <li><a href="download.html" class="nav-link">Download</a></li>
           <li><a href="docs.html" class="nav-link active">Docs</a></li>
@@ -68,6 +69,8 @@
           <li class="docs-nav-item"><a href="#monaco" class="docs-nav-link">Monaco Editor & Features</a></li>
           <li class="docs-nav-item"><a href="#synctex" class="docs-nav-link">SyncTeX Bidirectional Jump</a></li>
           <li class="docs-nav-item"><a href="#math-preview" class="docs-nav-link">Live Math Hover Tooltip</a></li>
+          <li class="docs-nav-item"><a href="#gdrive-sync" class="docs-nav-link">Google Drive Sync</a></li>
+          <li class="docs-nav-item"><a href="#collaborate-google-drive" class="docs-nav-link">Collaborate Using Google Drive</a></li>
           <li class="docs-nav-item"><a href="#library" class="docs-nav-link">Research Library</a></li>
           <li class="docs-nav-item"><a href="#ai-assistant" class="docs-nav-link">AI Assistant & Pro Tools</a></li>
           <li class="docs-nav-item"><a href="#ai-keywords" class="docs-nav-link">AI Directives & Keywords</a></li>
@@ -291,7 +294,7 @@ sudo dnf install -y texlive-scheme-medium
             <span>Bash</span>
           </div>
           <pre><code># Install the package:
-sudo dpkg -i andromeda-writer_amd64.deb
+sudo dpkg -i andromeda-writer_2.0.0_amd64.deb
 
 # If any dependencies (e.g., webkit2gtk) are missing, resolve them automatically:
 sudo apt update && sudo apt install -f -y</code></pre>
@@ -308,10 +311,10 @@ sudo apt update && sudo apt install -f -y</code></pre>
             <span>Bash</span>
           </div>
           <pre><code># Using DNF (automatically handles dependencies):
-sudo dnf install ./andromeda-writer-x86_64.rpm
+sudo dnf install ./andromeda-writer-2.0.0-1.x86_64.rpm
 
 # Or using rpm directly:
-sudo rpm -ivh andromeda-writer-x86_64.rpm</code></pre>
+sudo rpm -ivh andromeda-writer-2.0.0-1.x86_64.rpm</code></pre>
         </div>
 
         <!-- AppImage Installation -->
@@ -325,10 +328,10 @@ sudo rpm -ivh andromeda-writer-x86_64.rpm</code></pre>
             <span>Bash</span>
           </div>
           <pre><code># Make the downloaded AppImage executable:
-chmod +x Andromeda-x86_64.AppImage
+chmod +x Andromeda-2.0.0-x86_64.AppImage
 
 # Run Andromeda Writer:
-./Andromeda-x86_64.AppImage</code></pre>
+./Andromeda-2.0.0-x86_64.AppImage</code></pre>
         </div>
 
         <div class="callout callout-info">
@@ -462,6 +465,129 @@ and multi-line equations:
         <p class="doc-text">
           Hover your mouse pointer over any <code>$...$</code> or <code>\begin{equation}</code> block. Andromeda's embedded KaTeX sub-engine instantly generates a rendered mathematical tooltip above the cursor, ensuring syntax errors are caught before running the full compiler.
         </p>
+      </section>
+
+      <!-- 6a-1. Google Drive Sync -->
+      <section id="gdrive-sync" class="doc-section">
+        <span class="doc-badge">Cloud Synchronization</span>
+        <h2 class="doc-title">Google Drive Sync</h2>
+        <p class="doc-lead">
+          Seamless two-way cloud synchronization with your personal Google Drive, complete with background hashing, automatic recovery, and instant sync pausing.
+        </p>
+
+        <p class="doc-text">
+          Andromeda Writer connects directly to your Google Drive via official Google OAuth 2.0. Rather than scattering files across proprietary third-party servers, Andromeda creates a clean, transparent <code>Andromeda/</code> root directory inside your personal Google Drive. Every project folder is mirrored locally and in the cloud, giving you complete ownership and privacy over your LaTeX source files, images, and compiled PDFs.
+        </p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; margin: 24px 0;">
+          <div class="feature-card" style="padding: 20px;">
+            <h4 style="color: #38bdf8; margin-bottom: 8px; font-size: 1.02rem;">
+              Connecting Your Drive Account
+            </h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+              Associate your Google account in seconds. Navigate to <strong>Settings</strong> (<kbd>Ctrl+,</kbd>) &rarr; <strong>Google Drive</strong>, or click the Google Drive cloud status indicator in the bottom status bar and select <strong>Connect Google Drive</strong>. A secure browser window opens for one-click authorization without exposing credentials.
+            </p>
+          </div>
+
+          <div class="feature-card" style="padding: 20px;">
+            <h4 style="color: var(--accent-cyan); margin-bottom: 8px; font-size: 1.02rem;">
+              Two-Way Differential Sync
+            </h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+              Every time you save (<kbd>Ctrl+S</kbd>), Andromeda calculates cryptographic MD5 hashes of modified files and silently uploads diffs in the background without interrupting your typing. Click the Cloud Sync button in the File Explorer header to instantly pull remote updates or push local edits.
+            </p>
+          </div>
+
+          <div class="feature-card" style="padding: 20px;">
+            <h4 style="color: var(--accent-purple); margin-bottom: 8px; font-size: 1.02rem;">
+              Pause Sync Feature
+            </h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+              Need to work while offline, traveling, on metered cellular networks, or during experimental document refactoring? Click the Cloud Sync menu and choose <strong>Pause Sync</strong>. Andromeda immediately halts all background upload workers and remote polling, letting you work fully offline. Click <strong>Resume Sync</strong> whenever you are ready to reconcile changes.
+            </p>
+          </div>
+
+          <div class="feature-card" style="padding: 20px;">
+            <h4 style="color: #34d399; margin-bottom: 8px; font-size: 1.02rem;">
+              Cloud Trash & Safe File Recovery
+            </h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+              Accidentally deleted a chapter or image? Andromeda safeguards your work by transferring deleted project files to a dedicated Cloud Trash registry rather than permanently erasing them. Restore any deleted asset back into your working directory with a single click.
+            </p>
+          </div>
+        </div>
+
+        <div class="callout callout-tip" style="margin: 20px 0;">
+          <div class="callout-title">💡 Managing Cloud Projects Across Devices</div>
+          <p>
+            You can synchronize both existing local LaTeX projects and newly created ones. When you switch between your desktop workstation and laptop, logging into the same Google Drive account automatically discovers your cloud projects, allowing you to pull your entire manuscript with one click.
+          </p>
+        </div>
+      </section>
+
+      <!-- 6a-2. Collaborate Using Google Drive -->
+      <section id="collaborate-google-drive" class="doc-section">
+        <span class="doc-badge">Real-Time Collaboration</span>
+        <h2 class="doc-title">Collaborate Using Google Drive</h2>
+        <p class="doc-lead">
+          Co-author LaTeX papers in real time with live multi-user cursors, synchronized typing, integrated team chat, and military-grade End-to-End Encryption.
+        </p>
+
+        <p class="doc-text">
+          Andromeda brings modern collaborative writing directly to desktop LaTeX without sacrificing privacy or local compilation. Using your Google Drive folder as the shared workspace and Firebase Realtime Database for instant peer coordination, multiple researchers can edit the same manuscript concurrently with zero merge conflicts.
+        </p>
+
+        <div class="doc-screenshot-card" style="margin: 24px 0;">
+          <img src="assets/images/docs/realtime-collaboration.png" alt="Real-time multi-author collaboration in Andromeda Writer" class="doc-screenshot-img">
+          <div class="doc-screenshot-caption">
+            <strong>Live Multi-Author Cursors & Presence:</strong> Real-time keystroke transmission, live collaborator carets with floating author flags (e.g. <em>Marcus Vance</em>, <em>Elena Rostova</em>) in the Monaco editor, and active co-author presence badge in the File Explorer with AES-256-GCM End-to-End Encryption.
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; margin: 24px 0;">
+          <div class="feature-card" style="padding: 20px;">
+            <h4 style="color: #38bdf8; margin-bottom: 8px; font-size: 1.02rem;">
+              Sharing Projects & Owner Controls
+            </h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+              Click the <strong>Share Project</strong> icon in the File Explorer header. As the project owner, enter any collaborator's Gmail address and assign <em>Can edit</em> or <em>Can view</em> permissions. To maintain strict security, Andromeda automatically enforces Google Drive's <code>writersCanShare: False</code> policy—ensuring only the owner can invite new members or manage access.
+            </p>
+          </div>
+
+          <div class="feature-card" style="padding: 20px;">
+            <h4 style="color: var(--accent-cyan); margin-bottom: 8px; font-size: 1.02rem;">
+              Real-Time Keystroke Transmission
+            </h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+              Watch co-authors write equations, revise text, or add citations in real time. Powered by an optimized CRDT (Conflict-Free Replicated Data Type) engine, keystrokes are transmitted instantly over secure WebSockets, seamlessly interleaving concurrent edits without locking files or causing overwrites.
+            </p>
+          </div>
+
+          <div class="feature-card" style="padding: 20px;">
+            <h4 style="color: #f59e0b; margin-bottom: 8px; font-size: 1.02rem;">
+              Live Author Cursors & Presence
+            </h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+              Each co-author is assigned a distinctive color badge and avatar. Inside the Monaco editor, remote cursors appear as vibrant colored vertical carets topped with floating author name tags (such as <em>Elena Rostova</em> or <em>Marcus Vance</em>), showing exactly where each teammate is reading or writing.
+            </p>
+          </div>
+
+          <div class="feature-card" style="padding: 20px;">
+            <h4 style="color: var(--accent-purple); margin-bottom: 8px; font-size: 1.02rem;">
+              Live Team Chat & History Management
+            </h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+              Double-click the presence badge to open the real-time Team Chat panel alongside your code. Chat directly with co-authors, discuss edits, and coordinate drafting sections. Messages automatically prune after 7 days (or 100 messages), and authors can clear room history anytime with the Clear Chat button.
+            </p>
+          </div>
+        </div>
+
+        <div class="callout callout-tip" style="margin: 20px 0;">
+          <div class="callout-title">🔒 End-to-End Encrypted (AES-256-GCM)</div>
+          <p>
+            Your research and unpublished manuscripts deserve absolute privacy. All live text transmissions, cursor telemetry, and team chat messages are <strong>End-to-End Encrypted using AES-256-GCM</strong> (with authenticated Galois/Counter Mode). Encryption and decryption occur exclusively inside the local desktop applications using client-derived project keys. The cloud coordination server only relays opaque encrypted ciphertexts—meaning neither Firebase nor any third party can ever view your document text or chat communications.
+          </p>
+        </div>
       </section>
 
       <!-- 6b. Research Library -->
@@ -960,7 +1086,7 @@ Find benchmark @scholarly literature on transformer attention mechanisms
                 </h4>
                 <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 14px; line-height: 1.7; font-size: 0.92rem;">
                   <li><strong>Via Email Receipt:</strong> Open any billing receipt sent upon subscribing or renewal, and click the <strong>"Manage Subscription"</strong> or <strong>"View Order"</strong> link.</li>
-                  <li><strong>Via Customer Billing Portal:</strong> Access the <a href="https://app.lemonsqueezy.com/my-orders" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">Customer Billing Portal</a> with your checkout email address to view invoices or cancel auto-renewal with 1 click.</li>
+                  <li><strong>Via Customer Billing Portal:</strong> Access the <a href="https://user.andromedawriter.com/account.html" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">Customer Billing Portal</a> (or your Dodo Payments receipt link) with your checkout email address to view invoices or cancel auto-renewal with 1 click.</li>
                 </ul>
 
                 <h4 style="color: #a78bfa; font-size: 1rem; margin: 16px 0 10px; display: flex; align-items: center; gap: 8px;">
@@ -1083,7 +1209,7 @@ Find benchmark @scholarly literature on transformer attention mechanisms
     <div class="container">
       <div class="footer-bottom">
         <p>&copy; 2026 Andromeda Projects. Documentation & Specification. • <a href="contact.html" style="color: var(--accent-cyan); text-decoration: none;">Contact Support</a></p>
-        <a href="index.html" style="color: var(--accent-cyan);">← Back to Home</a>
+        <a href="/" style="color: var(--accent-cyan);">← Back to Home</a>
       </div>
     </div>
   </footer>

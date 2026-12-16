@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Download Andromeda Writer for Linux — Multi-Distro Hub</title>
   <meta name="description" content="Download and install Andromeda LaTeX Writer on Ubuntu, Debian, Fedora, Arch Linux, Manjaro, and openSUSE via APT, Flatpak, Snap, AppImage, or AUR.">
+    <link rel="canonical" href="https://andromedawriter.com/linux-download.html">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/png" href="assets/images/logo.png">
 </head>
@@ -17,7 +18,7 @@
   <!-- Navigation Bar -->
   <header class="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="brand-logo" id="brand-logo-link">
+      <a href="/" class="brand-logo" id="brand-logo-link">
         <img src="assets/images/logo.png" alt="Andromeda Logo">
         <span>Andromeda</span>
         <span class="brand-badge">Linux Hub</span>
@@ -25,7 +26,7 @@
 
       <nav>
         <ul class="nav-links">
-          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="/" class="nav-link">Home</a></li>
           <li><a href="https://plans.andromedawriter.com" class="nav-link">Plans</a></li>
           <li><a href="download.html" class="nav-link active">Download</a></li>
           <li><a href="docs.html" class="nav-link">Docs</a></li>
@@ -73,12 +74,12 @@
               Recommended for Ubuntu 22.04+, Debian 12+, Linux Mint, and Pop!_OS. Resolves all WebKitGTK dependencies in one shot.
             </p>
             <div class="terminal-box">
-              <span class="terminal-code" id="cmd-apt">sudo apt install ./andromeda-writer_amd64.deb</span>
+              <span class="terminal-code" id="cmd-apt">sudo apt install ./andromeda-writer_2.0.0_amd64.deb</span>
               <button class="btn-copy" data-target="cmd-apt">Copy</button>
             </div>
           </div>
           <div class="btn-group" style="margin-top: 16px;">
-            <a href="https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/andromeda-writer_amd64.deb" class="btn btn-primary" style="width: 100%;">
+            <a href="https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/andromeda-writer_2.0.0_amd64.deb" class="btn btn-primary" style="width: 100%;">
               <span>Download .deb (64-bit)</span>
             </a>
           </div>
@@ -165,12 +166,12 @@
               Single executable that runs immediately on any Linux distro without root privileges or package manager locks.
             </p>
             <div class="terminal-box">
-              <span class="terminal-code" id="cmd-appimage">chmod +x Andromeda-x86_64.AppImage && ./Andromeda-x86_64.AppImage</span>
+              <span class="terminal-code" id="cmd-appimage">chmod +x Andromeda-2.0.0-x86_64.AppImage && ./Andromeda-2.0.0-x86_64.AppImage</span>
               <button class="btn-copy" data-target="cmd-appimage">Copy</button>
             </div>
           </div>
           <div class="btn-group" style="margin-top: 16px;">
-            <a href="https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/Andromeda-x86_64.AppImage" class="btn btn-primary" style="width: 100%;">
+            <a href="https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/Andromeda-2.0.0-x86_64.AppImage" class="btn btn-primary" style="width: 100%;">
               <span>Download .AppImage</span>
             </a>
           </div>
@@ -226,12 +227,12 @@
               Native RPM package for Fedora 38+, Red Hat Enterprise Linux, CentOS Stream, and openSUSE.
             </p>
             <div class="terminal-box">
-              <span class="terminal-code" id="cmd-dnf">sudo dnf install ./andromeda-writer-x86_64.rpm</span>
+              <span class="terminal-code" id="cmd-dnf">sudo dnf install ./andromeda-writer-2.0.0-1.x86_64.rpm</span>
               <button class="btn-copy" data-target="cmd-dnf">Copy</button>
             </div>
           </div>
           <div class="btn-group" style="margin-top: 16px;">
-            <a href="https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/andromeda-writer-x86_64.rpm" class="btn btn-primary" style="width: 100%;">
+            <a href="https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/andromeda-writer-2.0.0-1.x86_64.rpm" class="btn btn-primary" style="width: 100%;">
               <span>Download .rpm</span>
             </a>
           </div>
@@ -248,19 +249,19 @@
           Andromeda Writer uses the native system web rendering engine (WebKitGTK). When installed via <code>.deb</code>, <code>.rpm</code>, Flatpak, or Snap, all required libraries (<code>libwebkit2gtk-4.1-0</code>, <code>libgtk-3-0</code>) are <strong>automatically downloaded and configured in one shot</strong> with zero manual intervention.
         </p>
         <div style="margin-top: 20px;">
-          <h4 style="font-size: 0.95rem; color: var(--accent-cyan); margin-bottom: 12px; font-weight: 600;">Official SHA256 Checksums (v1.0.2)</h4>
+          <h4 style="font-size: 0.95rem; color: var(--accent-cyan); margin-bottom: 12px; font-weight: 600;">Official SHA256 Checksums (v2.0.0)</h4>
           <div style="display: flex; flex-direction: column; gap: 8px;">
             <div class="terminal-box" style="margin: 0;">
-              <span class="terminal-code" id="chk-deb">deb: 42bc1ebab9fef55edb7453d41b72004c8110dfbfa3ff03504feb7a4a097baadf</span>
-              <button class="btn-copy" data-clipboard="42bc1ebab9fef55edb7453d41b72004c8110dfbfa3ff03504feb7a4a097baadf">Copy</button>
+              <span class="terminal-code" id="chk-deb">deb: 4890261ec5d913a891b88426966a8c52cf0cfd68f9f7284118f9e1f572352e0e</span>
+              <button class="btn-copy" data-clipboard="4890261ec5d913a891b88426966a8c52cf0cfd68f9f7284118f9e1f572352e0e">Copy</button>
             </div>
             <div class="terminal-box" style="margin: 0;">
-              <span class="terminal-code" id="chk-appimage">AppImage: fbd8a4362107421d0b59e5d06bf3c40708c99999ed0db04d4ad30d628ab9b4cd</span>
-              <button class="btn-copy" data-clipboard="fbd8a4362107421d0b59e5d06bf3c40708c99999ed0db04d4ad30d628ab9b4cd">Copy</button>
+              <span class="terminal-code" id="chk-appimage">AppImage: cd1e12d61195e83e836b345b9631a1f4c451f5978bd765b685ba475733f79360</span>
+              <button class="btn-copy" data-clipboard="cd1e12d61195e83e836b345b9631a1f4c451f5978bd765b685ba475733f79360">Copy</button>
             </div>
             <div class="terminal-box" style="margin: 0;">
-              <span class="terminal-code" id="chk-rpm">rpm: 34547554ebc376933b0ae9cca7dcb36e1d00977d2ac1bf9b7d3052ab210309c6</span>
-              <button class="btn-copy" data-clipboard="34547554ebc376933b0ae9cca7dcb36e1d00977d2ac1bf9b7d3052ab210309c6">Copy</button>
+              <span class="terminal-code" id="chk-rpm">rpm: faae679f532b8c6cc532bd9717aaf7701e2f1717e23c6e9c490810139912cfa0</span>
+              <button class="btn-copy" data-clipboard="faae679f532b8c6cc532bd9717aaf7701e2f1717e23c6e9c490810139912cfa0">Copy</button>
             </div>
           </div>
         </div>
@@ -292,7 +293,7 @@
       </div>
       <div class="footer-bottom">
         <p>&copy; 2026 Andromeda Projects. Cross-platform Linux release. • <a href="announcements.html" style="color: var(--accent-cyan); text-decoration: none; margin-right: 8px;">Announcements</a> • <a href="terms.html" style="color: var(--text-muted); text-decoration: none;">Terms &amp; Conditions</a></p>
-        <a href="index.html" style="color: var(--accent-cyan);">← Back to Home</a>
+        <a href="/" style="color: var(--accent-cyan);">← Back to Home</a>
       </div>
     </div>
   </footer>

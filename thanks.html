@@ -8,6 +8,7 @@
   <meta name="description"
     content="Thank you for downloading Andromeda Writer. Your download has started. Follow our installation instructions to get up and running in minutes.">
   <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://andromedawriter.com/thanks.html">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/png" href="assets/images/logo.png">
   <style>
@@ -119,7 +120,7 @@
   <!-- Navigation Bar -->
   <header class="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="brand-logo" id="brand-logo-link">
+      <a href="/" class="brand-logo" id="brand-logo-link">
         <img src="assets/images/logo.png" alt="Andromeda Logo">
         <span>Andromeda</span>
         <span class="brand-badge">Writer</span>
@@ -127,7 +128,7 @@
 
       <nav>
         <ul class="nav-links">
-          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="/" class="nav-link">Home</a></li>
           <li><a href="https://plans.andromedawriter.com" class="nav-link">Plans</a></li>
           <li><a href="download.html" class="nav-link">Download</a></li>
           <li><a href="docs.html" class="nav-link">Docs</a></li>
@@ -160,7 +161,7 @@
       <p class="section-desc"
         style="max-width: 540px; margin: 0 auto; color: var(--text-secondary); font-size: 0.98rem; line-height: 1.6;">
         Your download should begin automatically. If it doesn't start in a few moments, please <a
-          href="https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/Andromeda_setup.exe" id="manual-download-link" class="gradient-text"
+          href="https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/Andromeda_setup.exe" id="manual-download-link" class="gradient-text"
           style="font-weight: 700; text-decoration: underline;">click here to download directly</a>.
       </p>
 
@@ -197,7 +198,7 @@
       <div class="footer-bottom">
         <p>&copy; 2026 Andromeda Projects. All rights reserved. • <a href="mailto:contact@andromedawriter.com"
             style="color: var(--text-secondary); text-decoration: none;">contact@andromedawriter.com</a></p>
-        <a href="index.html" style="color: var(--accent-purple); font-weight: 600;">← Back to Home</a>
+        <a href="/" style="color: var(--accent-purple); font-weight: 600;">← Back to Home</a>
       </div>
     </div>
   </footer>
@@ -223,11 +224,11 @@
       if (!file) {
         if (os === 'linux') {
           const pkg = (params.get('pkg') || 'deb').toLowerCase();
-          if (pkg === 'rpm') file = 'https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/andromeda-writer-x86_64.rpm';
-          else if (pkg === 'appimage') file = 'https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/Andromeda-x86_64.AppImage';
-          else file = 'https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/andromeda-writer_amd64.deb';
+          if (pkg === 'rpm') file = 'https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/andromeda-writer-2.0.0-1.x86_64.rpm';
+          else if (pkg === 'appimage') file = 'https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/Andromeda-2.0.0-x86_64.AppImage';
+          else file = 'https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/andromeda-writer_2.0.0_amd64.deb';
         } else {
-          file = 'https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/Andromeda_setup.exe';
+          file = 'https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/Andromeda_setup.exe';
         }
       }
 

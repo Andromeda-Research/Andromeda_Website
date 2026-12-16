@@ -1,21 +1,21 @@
 {
-  "app_version": "1.0.2",
-  "release_date": "2026-11-09",
+  "app_version": "2.0.0",
+  "release_date": "2026-12-16",
   "critical": false,
-  "title": "Andromeda Writer v1.0.2 Released",
-  "message": "Major stability enhancements, workspace project management improvements, and refined light-theme contrast.",
+  "title": "Andromeda Writer v2.0.0 Released",
+  "message": "Major release v2.0.0 featuring Realtime Collaboration, Cloud Workspaces, Firebase OTA Templates, and Stability Enhancements.",
   "release_notes_url": "https://andromedawriter.com/download.html",
   "binaries": {
-    "windows_setup": "https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/Andromeda_setup.exe",
-    "linux_deb": "https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/andromeda-writer_amd64.deb",
-    "linux_rpm": "https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/andromeda-writer-x86_64.rpm",
-    "linux_appimage": "https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v1.0.2/Andromeda-x86_64.AppImage"
+    "windows_setup": "https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/Andromeda_setup.exe",
+    "linux_deb": "https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/andromeda-writer_2.0.0_amd64.deb",
+    "linux_rpm": "https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/andromeda-writer-2.0.0-1.x86_64.rpm",
+    "linux_appimage": "https://github.com/Andromeda-Research/Andromeda_Website/releases/download/v2.0.0/Andromeda-2.0.0-x86_64.AppImage"
   },
   "checksums": {
-    "windows_setup": "5d49d56f50f4e2accccfbad0aa181116730d8794e3d7e96ef5750682010cd281",
-    "linux_deb": "42bc1ebab9fef55edb7453d41b72004c8110dfbfa3ff03504feb7a4a097baadf",
-    "linux_rpm": "34547554ebc376933b0ae9cca7dcb36e1d00977d2ac1bf9b7d3052ab210309c6",
-    "linux_appimage": "fbd8a4362107421d0b59e5d06bf3c40708c99999ed0db04d4ad30d628ab9b4cd"
+    "windows_setup": "a37dce2fc049fe8bf555934a085657ab8ab4b4c4192ec6e070c1016ea8da6584",
+    "linux_deb": "4890261ec5d913a891b88426966a8c52cf0cfd68f9f7284118f9e1f572352e0e",
+    "linux_rpm": "faae679f532b8c6cc532bd9717aaf7701e2f1717e23c6e9c490810139912cfa0",
+    "linux_appimage": "cd1e12d61195e83e836b345b9631a1f4c451f5978bd765b685ba475733f79360"
   },
   "models": {
     "manifest_url": "https://firebasestorage.googleapis.com/v0/b/andromeda-latex-editor.appspot.com/o/models%2Fmanifest.json?alt=media",
