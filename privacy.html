@@ -91,7 +91,7 @@
   <main class="container legal-page">
     <article class="legal-card">
       <h1>Privacy Policy</h1>
-      <div class="last-updated">Last Updated: December 16, 2026</div>
+      <div class="last-updated">Last Updated: December 19, 2026</div>
 
       <h2>1. Overview: Local Architecture & User Privacy</h2>
       <p>
@@ -119,7 +119,21 @@
         <li><strong>User-Supplied API Keys (BYOK):</strong> When using your own Gemini API key, your AI queries are dispatched directly to Google's endpoints using your personal account credentials. Andromeda Writer does not proxy, intercept, record, or retain your personal API keys on our cloud infrastructure.</li>
       </ul>
 
-      <h2>4. Information We DO NOT Collect</h2>
+      <h2>4. Google Drive Integration &amp; Google API User Data</h2>
+      <p>
+        If you choose to enable Google Drive cloud sync or multi-author collaboration in Andromeda Writer, the desktop application requests the following Google OAuth scopes: <code>https://www.googleapis.com/auth/drive</code>, <code>https://www.googleapis.com/auth/drive.file</code>, <code>https://www.googleapis.com/auth/userinfo.email</code>, and <code>https://www.googleapis.com/auth/userinfo.profile</code>.
+      </p>
+      <ul>
+        <li><strong>How Google Drive Data Is Used:</strong> Andromeda Writer accesses Google Drive solely to create and synchronize your LaTeX project folders, discover folders shared with you by collaborators (<code>sharedWithMe</code>), recursively read/write project files inside shared folders, manage collaborator sharing permissions (adding/removing co-authors), and check whether shared folder access has been revoked.</li>
+        <li><strong>Direct Device-to-Drive Transfer:</strong> Project files and manuscripts are transferred directly between your local computer and Google Drive via encrypted HTTPS. Andromeda Writer's servers do <strong>not</strong> store copies of your Google Drive files or file contents. Limited non-content metadata (such as Drive folder IDs, project names, and collaborator emails/roles) may be stored in Firebase Realtime Database solely to coordinate live collaboration rooms and access checks.</li>
+        <li><strong>No Unauthorized Use or AI Training:</strong> We do <strong>not</strong> sell, rent, or transfer Google Drive user data to third parties or advertisers, do <strong>not</strong> allow human review of your Drive files, and do <strong>not</strong> use Google Workspace API data (including Drive file contents) to develop, improve, or train generalized AI or machine-learning models.</li>
+        <li><strong>Local Token Storage &amp; Revocation:</strong> Your Google OAuth credentials/tokens are stored locally on your device. You may disconnect Google Drive from inside Andromeda Writer at any time, and you can permanently revoke Andromeda Writer's access through your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">Google Account Permissions</a> page.</li>
+      </ul>
+      <p>
+        <strong>Google API Services User Data Policy (Limited Use Disclosure):</strong> Andromeda Writer's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">Google API Services User Data Policy</a>, including the Limited Use requirements.
+      </p>
+
+      <h2>5. Information We DO NOT Collect</h2>
       <ul>
         <li>We <strong>do not</strong> access, inspect, store, or transmit your private LaTeX source code, research papers, equations, bibliographies, or PDF files during standard offline editing and compilation.</li>
         <li>We <strong>do not</strong> collect, transmit, inspect, or store your personal Gemini API keys if you choose to configure them in the desktop application settings. User-supplied API keys remain strictly stored on your local device.</li>
@@ -127,7 +141,7 @@
         <li>We <strong>do not</strong> sell or lease your personal information to third parties or advertising networks.</li>
       </ul>
 
-      <h2>5. How We Use Information</h2>
+      <h2>6. How We Use Information</h2>
       <p>We use collected account details solely to:</p>
       <ul>
         <li>Authenticate your identity across authorized client devices.</li>
@@ -136,14 +150,14 @@
         <li>Expand offline LaTeX autocomplete databases using anonymous command aggregation.</li>
       </ul>
 
-      <h2>6. Data Security & Retention</h2>
+      <h2>7. Data Security &amp; Retention</h2>
       <p>
         Authentication and telemetry records are stored on Google Cloud Firebase with 256-bit SSL encryption in transit and at rest. You may request account deletion at any time by contacting our support team.
       </p>
 
-      <h2>7. Contact Us</h2>
+      <h2>8. Contact Us</h2>
       <p>
-        If you have questions regarding this Privacy Policy or data protection, please contact us at: <a href="mailto:contact@andromedawriter.com">contact@andromedawriter.com</a> or via our <a href="contact.html" style="color: var(--accent-cyan); text-decoration: underline;">Contact Form</a>.
+        If you have questions regarding this Privacy Policy or data protection, please contact us at: <a href="mailto:contact@andromedawriter.com">contact@andromedawriter.com</a> (or our OAuth support email <a href="mailto:contact.andromedawriter@gmail.com">contact.andromedawriter@gmail.com</a>) or via our <a href="contact.html" style="color: var(--accent-cyan); text-decoration: underline;">Contact Form</a>.
       </p>
     </article>
   </main>
